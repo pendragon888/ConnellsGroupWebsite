@@ -1,8 +1,8 @@
 import { LandingPage } from "@pages/landing/landing.page"
-import { Error404Page } from "@pages/landing/error404.page"
+import { AboutUsPage } from "@pages/ourGroup/aboutUs.page"
 import { ContactUsPage } from "@pages/contactUs/contactUs.page"
 import { ResearchPage } from "@pages/research/research.page"
-
+import { Error404Page } from "@pages/landing/error404.page"
 import { test as baseTest } from "@playwright/test"
 
 type MyPages = {
@@ -10,12 +10,21 @@ type MyPages = {
     contactUsPage: ContactUsPage
     researchPage: ResearchPage
     error404Page: Error404Page
+
+    //Our Group
+    aboutUsPage: AboutUsPage
 }
 
 export const test = baseTest.extend<MyPages>({
     landingPage: async ({ page }, use) => {
         await use(new LandingPage(page))
     },
+
+    //Our Group
+    aboutUsPage: async ({ page }, use) => {
+        await use(new AboutUsPage(page))
+    },
+
     contactUsPage: async ({ page }, use) => {
         await use(new ContactUsPage(page))
     },
