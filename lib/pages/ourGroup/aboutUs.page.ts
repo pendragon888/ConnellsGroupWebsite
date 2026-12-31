@@ -7,7 +7,7 @@ export class AboutUsPage {
 
     constructor(page:Page) {
         this.page = page
-        this.h1 = page.getByRole('heading').getByText('About Us')
+        this.h1 = page.locator('h1').getByText('About Us')
         this.body = page.locator('body')
     }
 
