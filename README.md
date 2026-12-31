@@ -7,6 +7,7 @@ This Playwright automation test framework uses TypeScript to automate [Connells 
 - Demonstrate use of POM (Page Object Model) to show readable, maintainable and scalable code.
 - Initialise setup tests to run first, confirming environment is ready before running remaining automation tests.
 - Create UI tests to verify core webpages are present and functional.
+- Create API tests to verify status (alternative smoke testing).
 - Integrate CI/CD workflow using GitHub Actions.
 - Development timeboxed to one working week.
 
@@ -50,7 +51,7 @@ Steps on how to install dependencies and execute the tests.
 6. To run tests from a specific spec file:
 
     ```bash
-    npx playwright test contact-us.spec.ts
+    npx playwright test contactUs.spec.ts
     ```
 
 
