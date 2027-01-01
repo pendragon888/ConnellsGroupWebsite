@@ -3,6 +3,8 @@ import { AboutUsPage } from "@pages/ourGroup/aboutUs.page"
 import { OurBrandsPage } from "@pages/ourGroup/ourBrands.page"
 import { EstateAgencyPage } from "@pages/ourServices/estateAgency.page"
 import { NewsPage } from "@pages/news/news.page"
+import { WorkWithUsPage } from "@pages/careers/workWithUs.page"
+import { SearchVacanciesPage } from "@pages/careers/searchVacancies.page"
 import { ContactUsPage } from "@pages/contactUs/contactUs.page"
 import { ResearchPage } from "@pages/research/research.page"
 import { Error404Page } from "@pages/landing/error404.page"
@@ -19,6 +21,11 @@ type MyPages = {
     estateAgencyPage: EstateAgencyPage
 
     newsPage: NewsPage
+
+    //Careers
+    workWithUsPage: WorkWithUsPage
+    searchVacanciesPage: SearchVacanciesPage
+
     contactUsPage: ContactUsPage
     researchPage: ResearchPage
     error404Page: Error404Page
@@ -46,6 +53,15 @@ export const test = baseTest.extend<MyPages>({
     newsPage: async ({ page }, use) => {
         await use(new NewsPage(page))
     },
+
+    //Careers
+    workWithUsPage: async ({ page }, use) => {
+        await use(new WorkWithUsPage(page))
+    },
+    searchVacanciesPage: async ({ page }, use) => {
+        await use(new SearchVacanciesPage(page))
+    },
+
     contactUsPage: async ({ page }, use) => {
         await use(new ContactUsPage(page))
     },
